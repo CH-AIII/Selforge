@@ -1,0 +1,8 @@
+# 本机授权、凭据与界面状态不进入模板共享内容。
+.claude/settings.local.json
+CLAUDE.local.md
+.env
+.env.*
+.secrets/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
